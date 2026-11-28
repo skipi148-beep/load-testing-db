@@ -1,0 +1,50 @@
+{
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 200,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 43.214999999999996,
+    "medianResTime" : 45.0,
+    "minResTime" : 25.0,
+    "maxResTime" : 173.0,
+    "pct1ResTime" : 51.0,
+    "pct2ResTime" : 56.849999999999966,
+    "pct3ResTime" : 75.85000000000014,
+    "throughput" : 38.248231019315355,
+    "receivedKBytesPerSec" : 1.5687751004016064,
+    "sentKBytesPerSec" : 0.0
+  },
+  "Call dorepeat_v2" : {
+    "transaction" : "Call dorepeat_v2",
+    "sampleCount" : 100,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 42.149999999999984,
+    "medianResTime" : 44.5,
+    "minResTime" : 25.0,
+    "maxResTime" : 76.0,
+    "pct1ResTime" : 50.0,
+    "pct2ResTime" : 52.0,
+    "pct3ResTime" : 75.81999999999991,
+    "throughput" : 19.790223629527013,
+    "receivedKBytesPerSec" : 0.811708391054819,
+    "sentKBytesPerSec" : 0.0
+  },
+  "Call dorepeat_v1" : {
+    "transaction" : "Call dorepeat_v1",
+    "sampleCount" : 100,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 44.27999999999999,
+    "medianResTime" : 45.0,
+    "minResTime" : 25.0,
+    "maxResTime" : 173.0,
+    "pct1ResTime" : 51.0,
+    "pct2ResTime" : 58.94999999999999,
+    "pct3ResTime" : 171.87999999999943,
+    "throughput" : 19.23816852635629,
+    "receivedKBytesPerSec" : 0.7890655059638322,
+    "sentKBytesPerSec" : 0.0
+  }
+}
